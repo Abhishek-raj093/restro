@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src\assets\Hero.png" alt="Restro restaurant landing page" />
+  <img src="public/assets/heroBanner.png" alt="Restro restaurant landing page" />
 </p>
 
 <div align="center">
